@@ -1,0 +1,19 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+tqdm
+pyarrow>=14,<20
+typing_extensions>=4.10
+# conversion notebook (01_download_convert_vindr_mammo.ipynb)
+requests
+opencv-python
+pydicom
+pylibjpeg
+pylibjpeg-openjpeg
+pylibjpeg-libjpeg
+# optional
+truststore
+# install torch and torchvision with the command for your CUDA version from https://pytorch.org
