@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article and the VinDr-Mammo dataset."
+title: "Tile and region bags for breast-level BI-RADS assessment on VinDr-Mammo: research code"
+type: software
+license: MIT
+repository-code: "https://github.com/zhexengaliangsar/vindr-mammo-tile-region-mil"
+keywords:
+  - mammography
+  - BI-RADS
+  - multiple-instance learning
+  - DINOv2
+  - VinDr-Mammo
+authors:
+  - family-names: Zhexengali
+    given-names: Angsar K.
+    orcid: "https://orcid.org/0009-0003-8848-6825"
+    affiliation: "Department of Computer and Software Engineering, L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+  - family-names: Akimbek
+    given-names: Gulmira A.
+    orcid: "https://orcid.org/0000-0001-7773-6479"
+    affiliation: "Department of Thermal Power Engineering, L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+  - family-names: Iskakov
+    given-names: Kazizat T.
+    orcid: "https://orcid.org/0000-0002-3872-4026"
+    affiliation: "Department of Computer and Software Engineering, L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+  - family-names: Mosavi
+    given-names: Amir
+    orcid: "https://orcid.org/0000-0003-4842-0613"
+    affiliation: "John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary"
+preferred-citation:
+  type: article
+  title: "Tile and Region Bags for Breast-Level BI-RADS Assessment on VinDr-Mammo"
+  status: submitted
+  authors:
+    - family-names: Zhexengali
+      given-names: Angsar K.
+      orcid: "https://orcid.org/0009-0003-8848-6825"
+      affiliation: "Department of Computer and Software Engineering, L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+    - family-names: Akimbek
+      given-names: Gulmira A.
+      orcid: "https://orcid.org/0000-0001-7773-6479"
+      affiliation: "Department of Thermal Power Engineering, L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+    - family-names: Iskakov
+      given-names: Kazizat T.
+      orcid: "https://orcid.org/0000-0002-3872-4026"
+      affiliation: "Department of Computer and Software Engineering, L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+    - family-names: Mosavi
+      given-names: Amir
+      orcid: "https://orcid.org/0000-0003-4842-0613"
+      affiliation: "John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary"
+references:
+  - type: dataset
+    title: "VinDr-Mammo: A large-scale benchmark dataset for computer-aided detection and diagnosis in full-field digital mammography (version 1.0.0)"
+    authors:
+      - family-names: Pham
+        given-names: Hieu Huy
+      - family-names: Nguyen Trung
+        given-names: Hieu
+      - family-names: Nguyen
+        given-names: Ha Quy
+    publisher:
+      name: PhysioNet
+    year: 2022
+    doi: "10.13026/br2v-7517"
